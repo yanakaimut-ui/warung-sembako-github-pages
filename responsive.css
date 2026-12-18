@@ -1,0 +1,141 @@
+/* ==========================================================================
+   responsive.css - Aturan Responsif Website Warung Sembako
+   Dipisahkan dari style.css untuk kemudahan pengelolaan & perawatan
+   ========================================================================== */
+
+/* Tablet Landscape & Laptop Kecil (<= 992px) */
+@media (max-width: 992px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .product-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .hero {
+    padding: 2.25rem 2rem;
+  }
+
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+
+  .hero-logo {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+/* Tablet Portrait & Smartphone Besar (<= 768px) */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.85rem;
+    padding: 0.85rem 1rem;
+  }
+
+  .main-nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .main-nav a {
+    padding: 0.5rem 0.85rem;
+    font-size: 0.95rem;
+  }
+
+  main {
+    padding: 1.5rem 1rem 2.5rem;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 2rem 1.25rem;
+    border-left: none;
+    border-top: 6px solid var(--accent);
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 1.65rem;
+  }
+
+  .hero p {
+    font-size: 0.98rem;
+  }
+
+  .hero-logo {
+    width: 110px;
+    height: 110px;
+  }
+
+  .page-title {
+    font-size: 1.65rem;
+  }
+
+  .section-box {
+    padding: 1.25rem;
+  }
+
+  .product-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Smartphone Kecil (<= 480px) */
+@media (max-width: 480px) {
+  .brand {
+    font-size: 1.2rem;
+  }
+
+  .brand img {
+    width: 44px;
+    height: 44px;
+  }
+
+  .main-nav {
+    gap: 0.3rem;
+  }
+
+  .main-nav a {
+    flex: 1 1 45%;
+    text-align: center;
+    padding: 0.45rem 0.5rem;
+    font-size: 0.9rem;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card img {
+    height: 210px;
+  }
+
+  .product-list {
+    grid-template-columns: 1fr;
+  }
+
+  .btn-cta {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 1.45rem;
+  }
+
+  footer {
+    font-size: 0.85rem;
+    padding: 1.25rem 0.75rem;
+  }
+}
